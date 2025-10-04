@@ -1,0 +1,73 @@
+Python3 --version
+Pythin interpretor that executes pythin code  - Python3 
+Editor - VSCode, Atom and Sublime
+IDE - PyCharm
+Ctrl + ` ----> Integrated Terminal 
+How to run python in VScode 
+Add built in plug in provided by MS to convert VSode to IDE
+Linting code
+PyLint -how they find any errors and report, 
+    View - Command Palletee
+PyLance 
+Formatting code 
+   Python Enhancement proposals - Peps
+   pep8  - Install plugin 
+   format on save option select 
+ecape sequence  - \"  \' \\ \n 
+
+
+fruit = "Apple"
+print(fruit[1:])
+print(fruit[1:-1])
+
+
+#formatted string 
+  # Full = f"{firstname} {lastname}"
+#
+
+number 
+## complex numbers 
+x= 1 +2j  # a + bi      i is imaginary number
+
+## Augmented assignment operator 
+x +=3
+
+Falsy
+# ""
+# 0
+# None
+
+Comparison Operators
+print("bag" > "apple"). --> because it is sorted by alphabets
+
+Conditional statements
+If
+
+Ternary Operator
+age = 20
+message = "Eligible" if age > 15 else "not eligible"
+print (message)
+
+logical operator
+and
+or
+not
+
+Chain comparison operator
+
+Loops and nested Loops
+
+
+
+https://www.youtube.com/watch?v=K5KVEU3aaeQ
+
+
+
+
+
+
+
+
+
+
+
